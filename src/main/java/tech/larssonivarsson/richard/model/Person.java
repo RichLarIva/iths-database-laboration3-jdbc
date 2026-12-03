@@ -40,6 +40,6 @@ public class Person {
 
     @Override
     public String toString() {
-        return "id: " + id + "\n\tFull Name: " + firstName + " " + lastName +"\n\tDate of birth: " + dob + "\n\tIncome: " + income + "\n";
+        return "id: " + id + "\n\tFull Name: " + firstName + " " + lastName +"\n\tDate of birth: " + dob + "\n\tIncome: " + income;
     }
 }
