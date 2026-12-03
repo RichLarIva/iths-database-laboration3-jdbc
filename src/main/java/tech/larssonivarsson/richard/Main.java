@@ -24,8 +24,9 @@ public class Main {
         {
             IO.println(MENU);
             String choice = IO.readln("Choice: ");
+            String normalizedChoice = (choice == null) ? "" : choice.trim().toLowerCase();
 
-            switch(choice.trim().toLowerCase())
+            switch(normalizedChoice)
             {
                 case "1":
                     createPerson();
